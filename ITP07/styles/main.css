@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue:       #0058FF;
+  --blue-dark:  #0041cc;
+  --blue-light: #e8f0ff;
+  --accent:     #FF5C5C;
+  --bg:         #f4f5fb;
+  --card:       #ffffff;
+  --border:     #e2e4ed;
+  --text:       #0f1117;
+  --muted:      #6b7280;
+  --purple:     #7c3aed;
+  --purple-bg:  #ede9fe;
+  --green:      #059669;
+  --green-bg:   #d1fae5;
+  --amber:      #d97706;
+  --amber-bg:   #fef3c7;
+  --pink:       #db2777;
+  --pink-bg:    #fce7f3;
+  --teal:       #0d9488;
+  --teal-bg:    #ccfbf1;
+  --radius:     14px;
+  --radius-sm:  8px;
+  --shadow:     0 2px 12px rgba(0,0,0,.07), 0 1px 3px rgba(0,0,0,.05);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.12);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95) translateY(10px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
